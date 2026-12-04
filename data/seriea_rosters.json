@@ -2,9 +2,9 @@
   "source": "Fantacalcio.it - Quotazioni + Statistiche ufficiali Serie A 2026/27",
   "source_url": "https://www.fantacalcio.it/quotazioni-fantacalcio/2026-27",
   "stats_source_url": "https://www.fantacalcio.it/statistiche-serie-a/2026-27/italia",
-  "generated_at": "2026-12-04T05:53:10.709049+00:00",
+  "generated_at": "2026-12-04T14:43:00.604963+00:00",
   "teams": 20,
-  "players_count": 606,
+  "players_count": 607,
   "players": [
     {
       "name": "Attaccante di raccordo",
@@ -4379,6 +4379,15 @@
       "fantacalcioId": 7347,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/sassuolo/bowie/7347",
       "fantamedia": 5.96
+    },
+    {
+      "name": "Punta centrale",
+      "team": "Sassuolo",
+      "role": "A",
+      "officialId": "fantacalcio:7159",
+      "fantacalcioId": 7159,
+      "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/sassuolo/skjellerup/7159",
+      "fantamedia": 0.0
     },
     {
       "name": "Centrocampista centrale",
