@@ -2,7 +2,7 @@
   "source": "Fantacalcio.it - Quotazioni + Statistiche ufficiali Serie A 2026/27",
   "source_url": "https://www.fantacalcio.it/quotazioni-fantacalcio/2026-27",
   "stats_source_url": "https://www.fantacalcio.it/statistiche-serie-a/2026-27/italia",
-  "generated_at": "2026-12-06T20:24:48.957545+00:00",
+  "generated_at": "2026-12-07T02:29:36.010801+00:00",
   "teams": 20,
   "players_count": 607,
   "players": [
@@ -13,7 +13,7 @@
       "officialId": "fantacalcio:5995",
       "fantacalcioId": 5995,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/de-ketelaere/5995",
-      "fantamedia": 6.73
+      "fantamedia": 6.64
     },
     {
       "name": "Attaccante di raccordo",
@@ -40,7 +40,7 @@
       "officialId": "fantacalcio:6435",
       "fantacalcioId": 6435,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/krstovic/6435",
-      "fantamedia": 8.19
+      "fantamedia": 8.32
     },
     {
       "name": "Punta centrale",
@@ -58,7 +58,7 @@
       "officialId": "fantacalcio:1850",
       "fantacalcioId": 1850,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/kessiè/1850",
-      "fantamedia": 6.7
+      "fantamedia": 7.08
     },
     {
       "name": "Centrocampista centrale",
@@ -94,7 +94,7 @@
       "officialId": "fantacalcio:2077",
       "fantacalcioId": 2077,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/pasalic/2077",
-      "fantamedia": 5.7
+      "fantamedia": 5.73
     },
     {
       "name": "Trequartista",
@@ -103,7 +103,7 @@
       "officialId": "fantacalcio:4479",
       "fantacalcioId": 4479,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/elmas/4479",
-      "fantamedia": 6.83
+      "fantamedia": 6.75
     },
     {
       "name": "Trequartista",
@@ -112,7 +112,7 @@
       "officialId": "fantacalcio:6844",
       "fantacalcioId": 6844,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/rowe/6844",
-      "fantamedia": 5.73
+      "fantamedia": 5.71
     },
     {
       "name": "Zalewski",
@@ -121,7 +121,7 @@
       "officialId": "fantacalcio:5422",
       "fantacalcioId": 5422,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/zalewski/5422",
-      "fantamedia": 7.35
+      "fantamedia": 7.27
     },
     {
       "name": "Difensore Centrale",
@@ -130,7 +130,7 @@
       "officialId": "fantacalcio:5526",
       "fantacalcioId": 5526,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/scalvini/5526",
-      "fantamedia": 5.68
+      "fantamedia": 5.71
     },
     {
       "name": "Difensore Centrale",
@@ -175,7 +175,7 @@
       "officialId": "fantacalcio:4887",
       "fantacalcioId": 4887,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/bellanova/4887",
-      "fantamedia": 6.12
+      "fantamedia": 6.22
     },
     {
       "name": "Difensore Destro",
@@ -274,7 +274,7 @@
       "officialId": "fantacalcio:4",
       "fantacalcioId": 4,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/atalanta/sportiello/4",
-      "fantamedia": 3.75
+      "fantamedia": 3.83
     },
     {
       "name": "Attaccante di raccordo",
@@ -1642,7 +1642,7 @@
       "officialId": "fantacalcio:6164",
       "fantacalcioId": 6164,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/vitinha-o/6164",
-      "fantamedia": 5.68
+      "fantamedia": 5.67
     },
     {
       "name": "Attaccante di raccordo",
@@ -1660,7 +1660,7 @@
       "officialId": "fantacalcio:7600",
       "fantacalcioId": 7600,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/osmajic/7600",
-      "fantamedia": 7.83
+      "fantamedia": 7.69
     },
     {
       "name": "Punta centrale",
@@ -1687,7 +1687,7 @@
       "officialId": "fantacalcio:6020",
       "fantacalcioId": 6020,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/ellertsson/6020",
-      "fantamedia": 6.35
+      "fantamedia": 6.29
     },
     {
       "name": "Centrocampista centrale",
@@ -1696,7 +1696,7 @@
       "officialId": "fantacalcio:5791",
       "fantacalcioId": 5791,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/frendrup/5791",
-      "fantamedia": 5.92
+      "fantamedia": 5.88
     },
     {
       "name": "Centrocampista centrale",
@@ -1714,7 +1714,7 @@
       "officialId": "fantacalcio:5946",
       "fantacalcioId": 5946,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/sow/5946",
-      "fantamedia": 5.9
+      "fantamedia": 5.92
     },
     {
       "name": "Centrocampista centrale",
@@ -1723,7 +1723,7 @@
       "officialId": "fantacalcio:7608",
       "fantacalcioId": 7608,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/wiafe/7608",
-      "fantamedia": 5.75
+      "fantamedia": 5.79
     },
     {
       "name": "El Shaarawy",
@@ -1741,7 +1741,7 @@
       "officialId": "fantacalcio:2857",
       "fantacalcioId": 2857,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/traorè-hj/2857",
-      "fantamedia": 5.92
+      "fantamedia": 6.64
     },
     {
       "name": "Trequartista",
@@ -1750,7 +1750,7 @@
       "officialId": "fantacalcio:4970",
       "fantacalcioId": 4970,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/messias/4970",
-      "fantamedia": 6.85
+      "fantamedia": 7.11
     },
     {
       "name": "Trequartista",
@@ -1795,7 +1795,7 @@
       "officialId": "fantacalcio:6660",
       "fantacalcioId": 6660,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/marcandalli/6660",
-      "fantamedia": 5.31
+      "fantamedia": 5.36
     },
     {
       "name": "Difensore Centrale",
@@ -1813,7 +1813,7 @@
       "officialId": "fantacalcio:6047",
       "fantacalcioId": 6047,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/ehizibue/6047",
-      "fantamedia": 6.06
+      "fantamedia": 5.95
     },
     {
       "name": "Difensore Sinistro",
@@ -1822,7 +1822,7 @@
       "officialId": "fantacalcio:5514",
       "fantacalcioId": 5514,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/vasquez/5514",
-      "fantamedia": 5.62
+      "fantamedia": 5.69
     },
     {
       "name": "Difensore Sinistro",
@@ -1831,7 +1831,7 @@
       "officialId": "fantacalcio:7537",
       "fantacalcioId": 7537,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/mitaj/7537",
-      "fantamedia": 5.67
+      "fantamedia": 5.75
     },
     {
       "name": "Difensore Sinistro",
@@ -1903,7 +1903,7 @@
       "officialId": "fantacalcio:7332",
       "fantacalcioId": 7332,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/bijlow/7332",
-      "fantamedia": 4.54
+      "fantamedia": 4.5
     },
     {
       "name": "Portiere",
@@ -2146,7 +2146,7 @@
       "officialId": "fantacalcio:6752",
       "fantacalcioId": 6752,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/woltemade/6752",
-      "fantamedia": 6.65
+      "fantamedia": 6.95
     },
     {
       "name": "Attaccante di raccordo",
@@ -2155,7 +2155,7 @@
       "officialId": "fantacalcio:6884",
       "fantacalcioId": 6884,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/conceicao/6884",
-      "fantamedia": 6.44
+      "fantamedia": 6.61
     },
     {
       "name": "Attaccante di raccordo",
@@ -2173,7 +2173,7 @@
       "officialId": "fantacalcio:4179",
       "fantacalcioId": 4179,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/gonzalez-n/4179",
-      "fantamedia": 6.67
+      "fantamedia": 6.57
     },
     {
       "name": "Attaccante di raccordo",
@@ -2182,7 +2182,7 @@
       "officialId": "fantacalcio:2832",
       "fantacalcioId": 2832,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/boga/2832",
-      "fantamedia": 6.29
+      "fantamedia": 6.75
     },
     {
       "name": "Attaccante di raccordo",
@@ -2227,7 +2227,7 @@
       "officialId": "fantacalcio:5685",
       "fantacalcioId": 5685,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/koopmeiners/5685",
-      "fantamedia": 6.9
+      "fantamedia": 6.91
     },
     {
       "name": "Centrocampista centrale",
@@ -2236,7 +2236,7 @@
       "officialId": "fantacalcio:4973",
       "fantacalcioId": 4973,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/mckennie/4973",
-      "fantamedia": 6.0
+      "fantamedia": 6.05
     },
     {
       "name": "Centrocampista centrale",
@@ -2290,7 +2290,7 @@
       "officialId": "fantacalcio:7436",
       "fantacalcioId": 7436,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/alajbegovic/7436",
-      "fantamedia": 6.23
+      "fantamedia": 6.54
     },
     {
       "name": "Zhegrova",
@@ -2308,7 +2308,7 @@
       "officialId": "fantacalcio:2788",
       "fantacalcioId": 2788,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/bremer/2788",
-      "fantamedia": 6.62
+      "fantamedia": 6.71
     },
     {
       "name": "Difensore Centrale",
@@ -2317,7 +2317,7 @@
       "officialId": "fantacalcio:5831",
       "fantacalcioId": 5831,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/gatti/5831",
-      "fantamedia": 6.8
+      "fantamedia": 6.67
     },
     {
       "name": "Difensore Centrale",
@@ -2326,7 +2326,7 @@
       "officialId": "fantacalcio:4976",
       "fantacalcioId": 4976,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/kalulu/4976",
-      "fantamedia": 5.79
+      "fantamedia": 5.85
     },
     {
       "name": "Difensore Centrale",
@@ -2353,7 +2353,7 @@
       "officialId": "fantacalcio:4657",
       "fantacalcioId": 4657,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/celik/4657",
-      "fantamedia": 5.85
+      "fantamedia": 5.91
     },
     {
       "name": "Difensore Sinistro",
@@ -2371,7 +2371,7 @@
       "officialId": "fantacalcio:5520",
       "fantacalcioId": 5520,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/cambiaso/5520",
-      "fantamedia": 5.69
+      "fantamedia": 5.78
     },
     {
       "name": "Difensore Sinistro",
@@ -2380,7 +2380,7 @@
       "officialId": "fantacalcio:6766",
       "fantacalcioId": 6766,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/kelly-l/6766",
-      "fantamedia": 5.8
+      "fantamedia": 5.92
     },
     {
       "name": "Non gioca più in Serie A",
@@ -2416,7 +2416,7 @@
       "officialId": "fantacalcio:4964",
       "fantacalcioId": 4964,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/juventus/vicario/4964",
-      "fantamedia": 5.0
+      "fantamedia": 5.07
     },
     {
       "name": "Portiere",
@@ -2443,7 +2443,7 @@
       "officialId": "fantacalcio:6398",
       "fantacalcioId": 6398,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/isaksen/6398",
-      "fantamedia": 7.92
+      "fantamedia": 7.81
     },
     {
       "name": "Attaccante di raccordo",
@@ -2452,7 +2452,7 @@
       "officialId": "fantacalcio:632",
       "fantacalcioId": 632,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/zaccagni/632",
-      "fantamedia": 7.27
+      "fantamedia": 7.5
     },
     {
       "name": "Attaccante di raccordo",
@@ -2461,7 +2461,7 @@
       "officialId": "fantacalcio:6556",
       "fantacalcioId": 6556,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/noslin/6556",
-      "fantamedia": 8.68
+      "fantamedia": 8.58
     },
     {
       "name": "Attaccante di raccordo",
@@ -2470,7 +2470,7 @@
       "officialId": "fantacalcio:5500",
       "fantacalcioId": 5500,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/cancellieri/5500",
-      "fantamedia": 6.5
+      "fantamedia": 6.44
     },
     {
       "name": "Attaccante di raccordo",
@@ -2506,7 +2506,7 @@
       "officialId": "fantacalcio:2038",
       "fantacalcioId": 2038,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/pinamonti/2038",
-      "fantamedia": 6.6
+      "fantamedia": 6.55
     },
     {
       "name": "Centrocampista centrale",
@@ -2515,7 +2515,7 @@
       "officialId": "fantacalcio:2848",
       "fantacalcioId": 2848,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/frattesi/2848",
-      "fantamedia": 7.42
+      "fantamedia": 7.36
     },
     {
       "name": "Centrocampista centrale",
@@ -2533,7 +2533,7 @@
       "officialId": "fantacalcio:6191",
       "fantacalcioId": 6191,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/belahyane/6191",
-      "fantamedia": 6.33
+      "fantamedia": 6.35
     },
     {
       "name": "Centrocampista centrale",
@@ -2542,7 +2542,7 @@
       "officialId": "fantacalcio:6629",
       "fantacalcioId": 6629,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/dele-bashiru/6629",
-      "fantamedia": 6.62
+      "fantamedia": 6.39
     },
     {
       "name": "Centrocampista centrale",
@@ -2551,7 +2551,7 @@
       "officialId": "fantacalcio:4459",
       "fantacalcioId": 4459,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/rovella/4459",
-      "fantamedia": 6.17
+      "fantamedia": 6.12
     },
     {
       "name": "Centrocampista centrale",
@@ -2578,7 +2578,7 @@
       "officialId": "fantacalcio:7012",
       "fantacalcioId": 7012,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/provstgaard/7012",
-      "fantamedia": 6.59
+      "fantamedia": 6.54
     },
     {
       "name": "Difensore Centrale",
@@ -2587,7 +2587,7 @@
       "officialId": "fantacalcio:6320",
       "fantacalcioId": 6320,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/doekhi/6320",
-      "fantamedia": 6.25
+      "fantamedia": 6.14
     },
     {
       "name": "Difensore Centrale",
@@ -2605,7 +2605,7 @@
       "officialId": "fantacalcio:6319",
       "fantacalcioId": 6319,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/leite/6319",
-      "fantamedia": 6.08
+      "fantamedia": 6.07
     },
     {
       "name": "Difensore Destro",
@@ -2632,7 +2632,7 @@
       "officialId": "fantacalcio:4817",
       "fantacalcioId": 4817,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/pedraza/4817",
-      "fantamedia": 5.94
+      "fantamedia": 5.9
     },
     {
       "name": "Difensore Sinistro",
@@ -2659,7 +2659,7 @@
       "officialId": "fantacalcio:7131",
       "fantacalcioId": 7131,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/floriani-mussolini/7131",
-      "fantamedia": 6.31
+      "fantamedia": 6.57
     },
     {
       "name": "Non gioca più in Serie A",
@@ -2686,7 +2686,7 @@
       "officialId": "fantacalcio:6482",
       "fantacalcioId": 6482,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/lazio/mandas/6482",
-      "fantamedia": 6.04
+      "fantamedia": 5.89
     },
     {
       "name": "Portiere",
@@ -2992,7 +2992,7 @@
       "officialId": "fantacalcio:2423",
       "fantacalcioId": 2423,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/pulisic/2423",
-      "fantamedia": 8.0
+      "fantamedia": 7.73
     },
     {
       "name": "Attaccante di raccordo",
@@ -3001,7 +3001,7 @@
       "officialId": "fantacalcio:7618",
       "fantacalcioId": 7618,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/hutchinson/7618",
-      "fantamedia": 6.5
+      "fantamedia": 6.57
     },
     {
       "name": "Non gioca più in Serie A",
@@ -3037,7 +3037,7 @@
       "officialId": "fantacalcio:6397",
       "fantacalcioId": 6397,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/ramos-g/6397",
-      "fantamedia": 6.5
+      "fantamedia": 6.43
     },
     {
       "name": "Punta centrale",
@@ -3055,7 +3055,7 @@
       "officialId": "fantacalcio:2379",
       "fantacalcioId": 2379,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/rabiot/2379",
-      "fantamedia": 8.86
+      "fantamedia": 8.67
     },
     {
       "name": "Centrocampista centrale",
@@ -3064,7 +3064,7 @@
       "officialId": "fantacalcio:2606",
       "fantacalcioId": 2606,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/modric/2606",
-      "fantamedia": 6.46
+      "fantamedia": 6.42
     },
     {
       "name": "Centrocampista centrale",
@@ -3073,7 +3073,7 @@
       "officialId": "fantacalcio:7203",
       "fantacalcioId": 7203,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/jashari/7203",
-      "fantamedia": 6.38
+      "fantamedia": 6.78
     },
     {
       "name": "Centrocampista centrale",
@@ -3082,7 +3082,7 @@
       "officialId": "fantacalcio:5295",
       "fantacalcioId": 5295,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/musah/5295",
-      "fantamedia": 6.08
+      "fantamedia": 6.04
     },
     {
       "name": "Centrocampista centrale",
@@ -3118,7 +3118,7 @@
       "officialId": "fantacalcio:6618",
       "fantacalcioId": 6618,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/cissè-a/6618",
-      "fantamedia": 8.5
+      "fantamedia": 8.3
     },
     {
       "name": "Moreira",
@@ -3127,7 +3127,7 @@
       "officialId": "fantacalcio:6372",
       "fantacalcioId": 6372,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/moreira/6372",
-      "fantamedia": 8.61
+      "fantamedia": 8.45
     },
     {
       "name": "Non gioca più in Serie A",
@@ -3172,7 +3172,7 @@
       "officialId": "fantacalcio:4751",
       "fantacalcioId": 4751,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/tomori/4751",
-      "fantamedia": 6.67
+      "fantamedia": 6.62
     },
     {
       "name": "Difensore Centrale",
@@ -3181,7 +3181,7 @@
       "officialId": "fantacalcio:5739",
       "fantacalcioId": 5739,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/de-winter/5739",
-      "fantamedia": 5.88
+      "fantamedia": 5.89
     },
     {
       "name": "Difensore Centrale",
@@ -3199,7 +3199,7 @@
       "officialId": "fantacalcio:7525",
       "fantacalcioId": 7525,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/diawara-s/7525",
-      "fantamedia": 5.83
+      "fantamedia": 5.86
     },
     {
       "name": "Difensore Sinistro",
@@ -3244,7 +3244,7 @@
       "officialId": "fantacalcio:4312",
       "fantacalcioId": 4312,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/milan/maignan/4312",
-      "fantamedia": 5.15
+      "fantamedia": 5.21
     },
     {
       "name": "Terracciano",
@@ -3811,7 +3811,7 @@
       "officialId": "fantacalcio:7561",
       "fantacalcioId": 7561,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/lontani/7561",
-      "fantamedia": 6.67
+      "fantamedia": 6.58
     },
     {
       "name": "Attaccante di raccordo",
@@ -3865,7 +3865,7 @@
       "officialId": "fantacalcio:7342",
       "fantacalcioId": 7342,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/elphege/7342",
-      "fantamedia": 6.14
+      "fantamedia": 6.06
     },
     {
       "name": "Punta centrale",
@@ -3874,7 +3874,7 @@
       "officialId": "fantacalcio:6229",
       "fantacalcioId": 6229,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/tourè-e/6229",
-      "fantamedia": 5.58
+      "fantamedia": 5.57
     },
     {
       "name": "Punta centrale",
@@ -3892,7 +3892,7 @@
       "officialId": "fantacalcio:6206",
       "fantacalcioId": 6206,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/fabbian/6206",
-      "fantamedia": 6.2
+      "fantamedia": 6.0
     },
     {
       "name": "Centrocampista centrale",
@@ -3901,7 +3901,7 @@
       "officialId": "fantacalcio:7628",
       "fantacalcioId": 7628,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/sierro/7628",
-      "fantamedia": 6.38
+      "fantamedia": 6.33
     },
     {
       "name": "Centrocampista centrale",
@@ -3910,7 +3910,7 @@
       "officialId": "fantacalcio:6898",
       "fantacalcioId": 6898,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/keita-m/6898",
-      "fantamedia": 5.69
+      "fantamedia": 5.71
     },
     {
       "name": "Centrocampista centrale",
@@ -3937,7 +3937,7 @@
       "officialId": "fantacalcio:7138",
       "fantacalcioId": 7138,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/ordonez-c/7138",
-      "fantamedia": 5.71
+      "fantamedia": 5.75
     },
     {
       "name": "Centrocampista centrale",
@@ -3946,7 +3946,7 @@
       "officialId": "fantacalcio:4349",
       "fantacalcioId": 4349,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/nicolussi-caviglia/4349",
-      "fantamedia": 5.0
+      "fantamedia": 5.33
     },
     {
       "name": "Non gioca più in Serie A",
@@ -3964,7 +3964,7 @@
       "officialId": "fantacalcio:7235",
       "fantacalcioId": 7235,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/troilo/7235",
-      "fantamedia": 5.5
+      "fantamedia": 5.57
     },
     {
       "name": "Difensore Centrale",
@@ -3973,7 +3973,7 @@
       "officialId": "fantacalcio:4137",
       "fantacalcioId": 4137,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/diego-carlos/4137",
-      "fantamedia": 5.0
+      "fantamedia": 5.21
     },
     {
       "name": "Difensore Centrale",
@@ -4009,7 +4009,7 @@
       "officialId": "fantacalcio:6664",
       "fantacalcioId": 6664,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/delprato/6664",
-      "fantamedia": 5.62
+      "fantamedia": 5.64
     },
     {
       "name": "Difensore Sinistro",
@@ -4018,7 +4018,7 @@
       "officialId": "fantacalcio:5862",
       "fantacalcioId": 5862,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/valeri/5862",
-      "fantamedia": 5.62
+      "fantamedia": 5.69
     },
     {
       "name": "Difensore Sinistro",
@@ -4072,7 +4072,7 @@
       "officialId": "fantacalcio:7411",
       "fantacalcioId": 7411,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/parma/daffara/7411",
-      "fantamedia": 4.6
+      "fantamedia": 4.58
     },
     {
       "name": "Portiere",
@@ -4639,7 +4639,7 @@
       "officialId": "fantacalcio:6646",
       "fantacalcioId": 6646,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/adams-c/6646",
-      "fantamedia": 7.82
+      "fantamedia": 7.62
     },
     {
       "name": "Attaccante di raccordo",
@@ -4657,7 +4657,7 @@
       "officialId": "fantacalcio:2061",
       "fantacalcioId": 2061,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/simeone/2061",
-      "fantamedia": 6.69
+      "fantamedia": 6.61
     },
     {
       "name": "Punta centrale",
@@ -4675,7 +4675,7 @@
       "officialId": "fantacalcio:608",
       "fantacalcioId": 608,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/zapata-d/608",
-      "fantamedia": 5.67
+      "fantamedia": 5.75
     },
     {
       "name": "Punta centrale",
@@ -4684,7 +4684,7 @@
       "officialId": "fantacalcio:2103",
       "fantacalcioId": 2103,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/pellegri/2103",
-      "fantamedia": 6.0
+      "fantamedia": 8.0
     },
     {
       "name": "Cacciamani",
@@ -4702,7 +4702,7 @@
       "officialId": "fantacalcio:1933",
       "fantacalcioId": 1933,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/mandragora/1933",
-      "fantamedia": 6.55
+      "fantamedia": 6.41
     },
     {
       "name": "Centrocampista centrale",
@@ -4729,7 +4729,7 @@
       "officialId": "fantacalcio:6170",
       "fantacalcioId": 6170,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/gineitis/6170",
-      "fantamedia": 5.95
+      "fantamedia": 5.88
     },
     {
       "name": "Centrocampista centrale",
@@ -4738,7 +4738,7 @@
       "officialId": "fantacalcio:5888",
       "fantacalcioId": 5888,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/casadei/5888",
-      "fantamedia": 5.5
+      "fantamedia": 6.4
     },
     {
       "name": "Centrocampista centrale",
@@ -4765,7 +4765,7 @@
       "officialId": "fantacalcio:5687",
       "fantacalcioId": 5687,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/vlasic/5687",
-      "fantamedia": 6.19
+      "fantamedia": 6.18
     },
     {
       "name": "Trequartista",
@@ -4774,7 +4774,7 @@
       "officialId": "fantacalcio:6218",
       "fantacalcioId": 6218,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/oristanio/6218",
-      "fantamedia": 5.75
+      "fantamedia": 5.7
     },
     {
       "name": "Difensore Centrale",
@@ -4783,7 +4783,7 @@
       "officialId": "fantacalcio:6642",
       "fantacalcioId": 6642,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/coco/6642",
-      "fantamedia": 5.88
+      "fantamedia": 5.89
     },
     {
       "name": "Difensore Centrale",
@@ -4792,7 +4792,7 @@
       "officialId": "fantacalcio:6495",
       "fantacalcioId": 6495,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/comuzzo/6495",
-      "fantamedia": 6.17
+      "fantamedia": 6.27
     },
     {
       "name": "Difensore Centrale",
@@ -4801,7 +4801,7 @@
       "officialId": "fantacalcio:5010",
       "fantacalcioId": 5010,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/ismajli/5010",
-      "fantamedia": 6.14
+      "fantamedia": 6.12
     },
     {
       "name": "Difensore Centrale",
@@ -4819,7 +4819,7 @@
       "officialId": "fantacalcio:7220",
       "fantacalcioId": 7220,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/belghali/7220",
-      "fantamedia": 6.7
+      "fantamedia": 6.59
     },
     {
       "name": "Difensore Destro",
@@ -4828,7 +4828,7 @@
       "officialId": "fantacalcio:5751",
       "fantacalcioId": 5751,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/patterson/5751",
-      "fantamedia": 5.42
+      "fantamedia": 5.5
     },
     {
       "name": "Difensore Sinistro",
@@ -4891,7 +4891,7 @@
       "officialId": "fantacalcio:6534",
       "fantacalcioId": 6534,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/torino/perri/6534",
-      "fantamedia": 4.55
+      "fantamedia": 4.46
     },
     {
       "name": "Portiere",
@@ -4909,7 +4909,7 @@
       "officialId": "fantacalcio:2766",
       "fantacalcioId": 2766,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/zaniolo/2766",
-      "fantamedia": 6.81
+      "fantamedia": 6.61
     },
     {
       "name": "Non gioca più in Serie A",
@@ -4945,7 +4945,7 @@
       "officialId": "fantacalcio:7161",
       "fantacalcioId": 7161,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/bayo-v/7161",
-      "fantamedia": 5.3
+      "fantamedia": 5.25
     },
     {
       "name": "Centrocampista centrale",
@@ -4954,7 +4954,7 @@
       "officialId": "fantacalcio:6684",
       "fantacalcioId": 6684,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/ekkelenkamp/6684",
-      "fantamedia": 6.77
+      "fantamedia": 6.68
     },
     {
       "name": "Centrocampista centrale",
@@ -4963,7 +4963,7 @@
       "officialId": "fantacalcio:6680",
       "fantacalcioId": 6680,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/karlstrom/6680",
-      "fantamedia": 5.92
+      "fantamedia": 5.86
     },
     {
       "name": "Centrocampista centrale",
@@ -4981,7 +4981,7 @@
       "officialId": "fantacalcio:5850",
       "fantacalcioId": 5850,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/lovric/5850",
-      "fantamedia": 7.5
+      "fantamedia": 6.88
     },
     {
       "name": "Centrocampista centrale",
@@ -4999,7 +4999,7 @@
       "officialId": "fantacalcio:6212",
       "fantacalcioId": 6212,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/zarraga/6212",
-      "fantamedia": 5.6
+      "fantamedia": 5.5
     },
     {
       "name": "Non gioca più in Serie A",
@@ -5035,7 +5035,7 @@
       "officialId": "fantacalcio:6783",
       "fantacalcioId": 6783,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/unai-gomez/6783",
-      "fantamedia": 5.62
+      "fantamedia": 5.61
     },
     {
       "name": "Difensore Centrale",
@@ -5044,7 +5044,7 @@
       "officialId": "fantacalcio:6021",
       "fantacalcioId": 6021,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/abankwah/6021",
-      "fantamedia": 6.21
+      "fantamedia": 6.12
     },
     {
       "name": "Difensore Centrale",
@@ -5053,7 +5053,7 @@
       "officialId": "fantacalcio:6956",
       "fantacalcioId": 6956,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/solet/6956",
-      "fantamedia": 5.88
+      "fantamedia": 5.78
     },
     {
       "name": "Difensore Centrale",
@@ -5080,7 +5080,7 @@
       "officialId": "fantacalcio:4263",
       "fantacalcioId": 4263,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/kabasele/4263",
-      "fantamedia": 5.61
+      "fantamedia": 5.3
     },
     {
       "name": "Difensore Destro",
@@ -5089,7 +5089,7 @@
       "officialId": "fantacalcio:4994",
       "fantacalcioId": 4994,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/vojvoda/4994",
-      "fantamedia": 5.65
+      "fantamedia": 5.64
     },
     {
       "name": "Difensore Destro",
@@ -5107,7 +5107,7 @@
       "officialId": "fantacalcio:5555",
       "fantacalcioId": 5555,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/kamara-h/5555",
-      "fantamedia": 6.42
+      "fantamedia": 6.29
     },
     {
       "name": "Difensore Sinistro",
@@ -5134,7 +5134,7 @@
       "officialId": "fantacalcio:7312",
       "fantacalcioId": 7312,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/arizala/7312",
-      "fantamedia": 5.75
+      "fantamedia": 5.67
     },
     {
       "name": "Non gioca più in Serie A",
@@ -5161,7 +5161,7 @@
       "officialId": "fantacalcio:6462",
       "fantacalcioId": 6462,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/okoye/6462",
-      "fantamedia": 4.15
+      "fantamedia": 4.0
     },
     {
       "name": "Portiere",
