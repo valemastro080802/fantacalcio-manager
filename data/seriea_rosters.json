@@ -2,9 +2,9 @@
   "source": "Fantacalcio.it - Quotazioni + Statistiche ufficiali Serie A 2026/27",
   "source_url": "https://www.fantacalcio.it/quotazioni-fantacalcio/2026-27",
   "stats_source_url": "https://www.fantacalcio.it/statistiche-serie-a/2026-27/italia",
-  "generated_at": "2026-12-18T08:12:10.891916+00:00",
+  "generated_at": "2026-12-18T14:57:57.997389+00:00",
   "teams": 20,
-  "players_count": 607,
+  "players_count": 608,
   "players": [
     {
       "name": "Attaccante di raccordo",
@@ -4910,6 +4910,15 @@
       "fantacalcioId": 2766,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/zaniolo/2766",
       "fantamedia": 6.85
+    },
+    {
+      "name": "Attaccante di raccordo",
+      "team": "Udinese",
+      "role": "A",
+      "officialId": "fantacalcio:7652",
+      "fantacalcioId": 7652,
+      "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/udinese/vinciati/7652",
+      "fantamedia": 0.0
     },
     {
       "name": "Non gioca più in Serie A",
