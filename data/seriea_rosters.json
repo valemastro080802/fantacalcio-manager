@@ -2,9 +2,9 @@
   "source": "Fantacalcio.it - Quotazioni + Statistiche ufficiali Serie A 2026/27",
   "source_url": "https://www.fantacalcio.it/quotazioni-fantacalcio/2026-27",
   "stats_source_url": "https://www.fantacalcio.it/statistiche-serie-a/2026-27/italia",
-  "generated_at": "2026-12-29T16:32:33.467839+00:00",
+  "generated_at": "2026-12-29T22:41:37.089644+00:00",
   "teams": 20,
-  "players_count": 608,
+  "players_count": 609,
   "players": [
     {
       "name": "Attaccante di raccordo",
@@ -1346,6 +1346,15 @@
       "fantacalcioId": 6204,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/frosinone/kvernadze/6204",
       "fantamedia": 7.32
+    },
+    {
+      "name": "Attaccante di raccordo",
+      "team": "Frosinone",
+      "role": "A",
+      "officialId": "fantacalcio:7679",
+      "fantacalcioId": 7679,
+      "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/frosinone/abraham-p/7679",
+      "fantamedia": 0.0
     },
     {
       "name": "Punta centrale",
