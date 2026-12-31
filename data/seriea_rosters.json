@@ -2,9 +2,9 @@
   "source": "Fantacalcio.it - Quotazioni + Statistiche ufficiali Serie A 2026/27",
   "source_url": "https://www.fantacalcio.it/quotazioni-fantacalcio/2026-27",
   "stats_source_url": "https://www.fantacalcio.it/statistiche-serie-a/2026-27/italia",
-  "generated_at": "2026-12-31T07:54:58.666261+00:00",
+  "generated_at": "2026-12-31T16:20:32.164308+00:00",
   "teams": 20,
-  "players_count": 609,
+  "players_count": 610,
   "players": [
     {
       "name": "Attaccante di raccordo",
@@ -3659,6 +3659,15 @@
       "fantacalcioId": 4220,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/napoli/zambo-anguissa/4220",
       "fantamedia": 5.96
+    },
+    {
+      "name": "Centrocampista centrale",
+      "team": "Napoli",
+      "role": "C",
+      "officialId": "fantacalcio:7686",
+      "fantacalcioId": 7686,
+      "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/napoli/andrè/7686",
+      "fantamedia": 0.0
     },
     {
       "name": "De Bruyne",
