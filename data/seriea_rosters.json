@@ -2,7 +2,7 @@
   "source": "Fantacalcio.it - Quotazioni + Statistiche ufficiali Serie A 2026/27",
   "source_url": "https://www.fantacalcio.it/quotazioni-fantacalcio/2026-27",
   "stats_source_url": "https://www.fantacalcio.it/statistiche-serie-a/2026-27/italia",
-  "generated_at": "2026-12-30T19:27:02.102307+00:00",
+  "generated_at": "2026-12-31T00:59:49.193364+00:00",
   "teams": 20,
   "players_count": 609,
   "players": [
@@ -1679,6 +1679,15 @@
       "fantacalcioId": 4923,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/colombo/4923",
       "fantamedia": 5.57
+    },
+    {
+      "name": "Punta centrale",
+      "team": "Genoa",
+      "role": "A",
+      "officialId": "fantacalcio:6215",
+      "fantacalcioId": 6215,
+      "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/genoa/lucca/6215",
+      "fantamedia": 5.56
     },
     {
       "name": "Punta centrale",
@@ -3614,15 +3623,6 @@
       "fantacalcioId": 6052,
       "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/napoli/hojlund/6052",
       "fantamedia": 6.73
-    },
-    {
-      "name": "Punta centrale",
-      "team": "Napoli",
-      "role": "A",
-      "officialId": "fantacalcio:6215",
-      "fantacalcioId": 6215,
-      "profileUrl": "https://www.fantacalcio.it/serie-a/squadre/napoli/lucca/6215",
-      "fantamedia": 5.56
     },
     {
       "name": "Centrocampista centrale",
